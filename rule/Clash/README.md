@@ -188,6 +188,7 @@
 
 |📟Google|  |  |  |  |
 | ---- | ---- | ---- | ---- | ---- |
+|[GoogleTV](https://github.com/pengng/ios_rule_script/tree/master/rule/Clash/GoogleTV) |[GooglePlay](https://github.com/pengng/ios_rule_script/tree/master/rule/Clash/GooglePlay) |[GoogleAccount](https://github.com/pengng/ios_rule_script/tree/master/rule/Clash/GoogleAccount) |  |  |
 |[Google](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/Google) |[GoogleDrive](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/GoogleDrive) |[YouTubeMusic](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/YouTubeMusic) |[GoogleSearch](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/GoogleSearch) |[GoogleVoice](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/GoogleVoice) ||||
 |[Chromecast](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/Chromecast) |[谷歌推送](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/GoogleFCM) |[BardAI](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/BardAI) |[Gemini](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/Gemini) |||
 

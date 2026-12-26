@@ -188,6 +188,7 @@
 
 |📟Google|  |  |  |  |
 | ---- | ---- | ---- | ---- | ---- |
+|[GoogleTV](https://github.com/pengng/ios_rule_script/tree/master/rule/Shadowrocket/GoogleTV) |[GooglePlay](https://github.com/pengng/ios_rule_script/tree/master/rule/Shadowrocket/GooglePlay) |[GoogleAccount](https://github.com/pengng/ios_rule_script/tree/master/rule/Shadowrocket/GoogleAccount) |  |  |
 |[Google](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Shadowrocket/Google) |[GoogleDrive](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Shadowrocket/GoogleDrive) |[YouTubeMusic](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Shadowrocket/YouTubeMusic) |[GoogleSearch](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Shadowrocket/GoogleSearch) |[GoogleVoice](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Shadowrocket/GoogleVoice) ||||
 |[Chromecast](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Shadowrocket/Chromecast) |[谷歌推送](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Shadowrocket/GoogleFCM) |[BardAI](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Shadowrocket/BardAI) |[Gemini](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Shadowrocket/Gemini) |||
 

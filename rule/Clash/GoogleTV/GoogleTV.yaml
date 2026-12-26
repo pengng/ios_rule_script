@@ -1,0 +1,14 @@
+# NAME: GoogleTV
+# AUTHOR: pengng
+# REPO: https://github.com/pengng/ios_rule_script
+# UPDATED: 2026-12-26 22:30:10
+# DOMAIN: 5
+# DOMAIN-SUFFIX: 1
+# TOTAL: 6
+payload:
+  - DOMAIN,androidtvchannels-pa.googleapis.com
+  - DOMAIN,androidtvlauncherxfe-pa.googleapis.com
+  - DOMAIN,androidtvwatsonfe-pa.googleapis.com
+  - DOMAIN,playmoviesdfe-pa.googleapis.com
+  - DOMAIN,tv.google.com
+  - DOMAIN-SUFFIX,tv.google

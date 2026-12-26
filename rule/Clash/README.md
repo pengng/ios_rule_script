@@ -178,6 +178,7 @@
 |[AppleMusic](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/AppleMusic) |[AppleNews](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/AppleNews) |[AppleTV](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/AppleTV) |[iOS系统升级](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/SystemOTA) |[Siri](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/Siri) |||
 |[查找](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/FindMy) |[Apple](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/Apple) |[AppleProxy](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/AppleProxy) |[iCloudPrivateRelay](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/iCloudPrivateRelay) |[AppleDev](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/AppleDev) ||
 |[AppleFirmware](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/AppleFirmware) |[AppleHardware](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/AppleHardware) |[AppleMedia](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/AppleMedia) |[Beats](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/Beats) |[AppleID](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/AppleID) |
+|[AppleIntelligence](https://github.com/pengng/ios_rule_script/tree/master/rule/Clash/AppleIntelligence) |  |  |  |  |
 
 
 |🗄️Microsoft|  |  |  |  |

@@ -1,0 +1,18 @@
+# NAME: AppleIntelligence
+# AUTHOR: pengng
+# REPO: https://github.com/pengng/ios_rule_script
+# UPDATED: 2026-12-27 00:49:03
+# DOMAIN: 1
+# DOMAIN-KEYWORD: 1
+# DOMAIN-SUFFIX: 8
+# TOTAL: 10
+DOMAIN,cp4.cloudflare.com
+DOMAIN-SUFFIX,ai.apple.com
+DOMAIN-SUFFIX,apple-intelligence.apple.com
+DOMAIN-SUFFIX,apple-relay.apple.com
+DOMAIN-SUFFIX,apple-relay.cloudflare.com
+DOMAIN-SUFFIX,apple-relay.fastly-edge.com
+DOMAIN-SUFFIX,gspe1-ssl.ls.apple.com
+DOMAIN-SUFFIX,guzzoni.apple.com
+DOMAIN-SUFFIX,smoot.apple.com
+DOMAIN-KEYWORD,apple-relay

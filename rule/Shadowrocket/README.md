@@ -141,6 +141,7 @@
 |[BesTV](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Shadowrocket/BesTV) |[中国教育电视台](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Shadowrocket/CETV) |[SMG](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Shadowrocket/SMG) |[爱企查](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Shadowrocket/AiQiCha) |[中国国航](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Shadowrocket/AirChina) |
 |[aiXcoder](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Shadowrocket/aiXcoder) |[游侠网](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Shadowrocket/Ali213) |[安兔兔](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Shadowrocket/Antutu) |[Apifox](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Shadowrocket/Apifox) |[AmazonCN](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Shadowrocket/AmazonCN) |
 |[Stripe](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Shadowrocket/Stripe) |
+|[QQ](https://github.com/pengng/ios_rule_script/tree/master/rule/Shadowrocket/QQ) |[淘宝](https://github.com/pengng/ios_rule_script/tree/master/rule/Shadowrocket/Taobao) |  |  |  |
 
 
 |🇨🇳MainlandMedia|  |  |  |  |

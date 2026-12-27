@@ -141,6 +141,7 @@
 |[3Type](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/3Type) |[4Paradigm](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/4Paradigm) |[BesTV](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/BesTV) |[中国教育电视台](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/CETV) |[SMG](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/SMG) |
 |[爱企查](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/AiQiCha) |[中国国航](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/AirChina) |[aiXcoder](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/aiXcoder) |[游侠网](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/Ali213) |[安兔兔](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/Antutu) |
 |[Apifox](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/Apifox) |[AmazonCN](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/AmazonCN) |[Stripe](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/Stripe) |
+|[QQ](https://github.com/pengng/ios_rule_script/tree/master/rule/Clash/QQ) |[淘宝](https://github.com/pengng/ios_rule_script/tree/master/rule/Clash/Taobao) |  |  |  |
 
 
 |🇨🇳MainlandMedia|  |  |  |  |

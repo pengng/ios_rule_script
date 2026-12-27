@@ -1,0 +1,25 @@
+# NAME: QQ
+# AUTHOR: pengng
+# REPO: https://github.com/pengng/ios_rule_script
+# UPDATED: 2026-12-27 13:19:36
+# DOMAIN-SUFFIX: 19
+# TOTAL: 19
+DOMAIN-SUFFIX,3gqq.qq.com
+DOMAIN-SUFFIX,connect.qq.com
+DOMAIN-SUFFIX,idqqimg.com
+DOMAIN-SUFFIX,im.qq.com
+DOMAIN-SUFFIX,imqq.cn
+DOMAIN-SUFFIX,imqq.com
+DOMAIN-SUFFIX,msf.3g.qq.com
+DOMAIN-SUFFIX,nt.qq.com
+DOMAIN-SUFFIX,ptlogin2.qq.com
+DOMAIN-SUFFIX,qlogo.cn
+DOMAIN-SUFFIX,qpic.cn
+DOMAIN-SUFFIX,qqimg.net
+DOMAIN-SUFFIX,qqlogin.qq.com
+DOMAIN-SUFFIX,qun.qq.com
+DOMAIN-SUFFIX,qzone.com
+DOMAIN-SUFFIX,qzone.qq.com
+DOMAIN-SUFFIX,qzoneapp.com
+DOMAIN-SUFFIX,ssl.qq.com
+DOMAIN-SUFFIX,up.qq.com

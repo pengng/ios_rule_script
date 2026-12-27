@@ -1,0 +1,16 @@
+# NAME: Taobao
+# AUTHOR: pengng
+# REPO: https://github.com/pengng/ios_rule_script
+# UPDATED: 2026-12-27 13:19:36
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+payload:
+  - DOMAIN-SUFFIX,alicdn.com
+  - DOMAIN-SUFFIX,hz.pre.tbusergw.taobao.net
+  - DOMAIN-SUFFIX,hz.tbusergw.taobao.net
+  - DOMAIN-SUFFIX,taobao.cn
+  - DOMAIN-SUFFIX,taobao.com
+  - DOMAIN-SUFFIX,taobao.org
+  - DOMAIN-SUFFIX,taobaocdn.com
+  - DOMAIN-SUFFIX,tb.cn
+  - DOMAIN-SUFFIX,tbcdn.cn

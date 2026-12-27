@@ -1,0 +1,23 @@
+# NAME: Schwab
+# AUTHOR: pengng
+# REPO: https://github.com/pengng/ios_rule_script
+# UPDATED: 2026-12-27 13:58:53
+# DOMAIN-SUFFIX: 15
+# IP-CIDR: 1
+# TOTAL: 16
+DOMAIN-SUFFIX,schwab.com
+DOMAIN-SUFFIX,schwab.com.cn
+DOMAIN-SUFFIX,schwab.com.hk
+DOMAIN-SUFFIX,schwab.co.uk
+DOMAIN-SUFFIX,schwabapi.com
+DOMAIN-SUFFIX,schwabcdn.com
+DOMAIN-SUFFIX,schwabbank.com
+DOMAIN-SUFFIX,schwabinstitutional.com
+DOMAIN-SUFFIX,schwabmoneywise.com
+DOMAIN-SUFFIX,schwabassetmanagement.com
+DOMAIN-SUFFIX,schwabfunds.com
+DOMAIN-SUFFIX,schwabrt.com
+DOMAIN-SUFFIX,aboutschwab.com
+DOMAIN-SUFFIX,thinkorswim.com
+DOMAIN-SUFFIX,tdameritrade.com
+IP-CIDR,162.93.0.0/16,no-resolve

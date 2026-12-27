@@ -141,7 +141,7 @@
 |[BesTV](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Shadowrocket/BesTV) |[中国教育电视台](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Shadowrocket/CETV) |[SMG](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Shadowrocket/SMG) |[爱企查](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Shadowrocket/AiQiCha) |[中国国航](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Shadowrocket/AirChina) |
 |[aiXcoder](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Shadowrocket/aiXcoder) |[游侠网](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Shadowrocket/Ali213) |[安兔兔](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Shadowrocket/Antutu) |[Apifox](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Shadowrocket/Apifox) |[AmazonCN](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Shadowrocket/AmazonCN) |
 |[Stripe](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Shadowrocket/Stripe) |
-|[QQ](https://github.com/pengng/ios_rule_script/tree/master/rule/Shadowrocket/QQ) |[淘宝](https://github.com/pengng/ios_rule_script/tree/master/rule/Shadowrocket/Taobao) |  |  |  |
+|[QQ](https://github.com/pengng/ios_rule_script/tree/master/rule/Shadowrocket/QQ) |[淘宝](https://github.com/pengng/ios_rule_script/tree/master/rule/Shadowrocket/Taobao) |[微信精简版](https://github.com/pengng/ios_rule_script/tree/master/rule/Shadowrocket/WeChatLite) |  |  |
 
 
 |🇨🇳MainlandMedia|  |  |  |  |
@@ -204,6 +204,7 @@
 |🏦金融服务|  |  |  |  |
 | ---- | ---- | ---- | ---- | ---- |
 |[众安银行](https://github.com/pengng/ios_rule_script/tree/master/rule/Shadowrocket/ZABank) |[大象银行](https://github.com/pengng/ios_rule_script/tree/master/rule/Shadowrocket/EleBank) |[香港汇丰](https://github.com/pengng/ios_rule_script/tree/master/rule/Shadowrocket/HSBCHK) |[中银香港](https://github.com/pengng/ios_rule_script/tree/master/rule/Shadowrocket/BOCHK) |[Wise](https://github.com/pengng/ios_rule_script/tree/master/rule/Shadowrocket/Wise) |
+|[嘉信理财](https://github.com/pengng/ios_rule_script/tree/master/rule/Shadowrocket/Schwab) |[第一证券](https://github.com/pengng/ios_rule_script/tree/master/rule/Shadowrocket/Firstrade) |  |  |  |
 
 |🖥️Other|  |  |  |  |
 | ---- | ---- | ---- | ---- | ---- |

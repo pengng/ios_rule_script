@@ -141,7 +141,7 @@
 |[3Type](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/3Type) |[4Paradigm](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/4Paradigm) |[BesTV](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/BesTV) |[中国教育电视台](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/CETV) |[SMG](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/SMG) |
 |[爱企查](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/AiQiCha) |[中国国航](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/AirChina) |[aiXcoder](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/aiXcoder) |[游侠网](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/Ali213) |[安兔兔](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/Antutu) |
 |[Apifox](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/Apifox) |[AmazonCN](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/AmazonCN) |[Stripe](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Clash/Stripe) |
-|[QQ](https://github.com/pengng/ios_rule_script/tree/master/rule/Clash/QQ) |[淘宝](https://github.com/pengng/ios_rule_script/tree/master/rule/Clash/Taobao) |  |  |  |
+|[QQ](https://github.com/pengng/ios_rule_script/tree/master/rule/Clash/QQ) |[淘宝](https://github.com/pengng/ios_rule_script/tree/master/rule/Clash/Taobao) |[微信精简版](https://github.com/pengng/ios_rule_script/tree/master/rule/Clash/WeChatLite) |  |  |
 
 
 |🇨🇳MainlandMedia|  |  |  |  |
@@ -204,6 +204,7 @@
 |🏦金融服务|  |  |  |  |
 | ---- | ---- | ---- | ---- | ---- |
 |[众安银行](https://github.com/pengng/ios_rule_script/tree/master/rule/Clash/ZABank) |[大象银行](https://github.com/pengng/ios_rule_script/tree/master/rule/Clash/EleBank) |[香港汇丰](https://github.com/pengng/ios_rule_script/tree/master/rule/Clash/HSBCHK) |[中银香港](https://github.com/pengng/ios_rule_script/tree/master/rule/Clash/BOCHK) |[Wise](https://github.com/pengng/ios_rule_script/tree/master/rule/Clash/Wise) |
+|[嘉信理财](https://github.com/pengng/ios_rule_script/tree/master/rule/Clash/Schwab) |[第一证券](https://github.com/pengng/ios_rule_script/tree/master/rule/Clash/Firstrade) |  |  |  |
 
 |🖥️Other|  |  |  |  |
 | ---- | ---- | ---- | ---- | ---- |

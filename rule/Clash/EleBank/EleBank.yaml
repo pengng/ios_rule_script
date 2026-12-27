@@ -1,0 +1,8 @@
+# NAME: EleBank
+# AUTHOR: pengng
+# REPO: https://github.com/pengng/ios_rule_script
+# UPDATED: 2026-12-27 13:23:40
+# DOMAIN-SUFFIX: 1
+# TOTAL: 1
+payload:
+  - DOMAIN-SUFFIX,elebank.com

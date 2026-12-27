@@ -1,0 +1,10 @@
+# NAME: ZABank
+# AUTHOR: pengng
+# REPO: https://github.com/pengng/ios_rule_script
+# UPDATED: 2026-12-27 13:23:40
+# DOMAIN-SUFFIX: 3
+# TOTAL: 3
+payload:
+  - DOMAIN-SUFFIX,za.group
+  - DOMAIN-SUFFIX,zainvest.group
+  - DOMAIN-SUFFIX,zajourney.com
